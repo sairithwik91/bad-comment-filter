@@ -1,0 +1,21 @@
+function checkComment(){
+
+let badWords = ["stupid","idiot","hate","badword"];
+
+let comment = document.getElementById("commentInput").value.toLowerCase();
+
+let result = document.getElementById("result");
+
+for(let i=0;i<badWords.length;i++){
+
+    if(comment.includes(badWords[i])){
+        result.innerHTML = "❌ Comment Deleted (Bad Language)";
+        result.style.color="red";
+        return;
+    }
+}
+
+result.innerHTML="✅ Comment Posted Successfully";
+result.style.color="green";
+
+}
